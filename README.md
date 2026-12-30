@@ -309,6 +309,11 @@ The project demonstrates the image-sharing algorithm and separate authentication
 
 **H.A.D.** explores a combination of image processing, threshold cryptography and blockchain application development through a local-testnet wallet prototype.
 
-<img width="590" height="1278" alt="IMG_4865" src="https://github.com/user-attachments/assets/37a52a11-e80b-4354-bace-4f1ba488f8e9" />
-<img width="590" height="1278" alt="IMG_4866" src="https://github.com/user-attachments/assets/727c337e-40f1-4a76-b401-4037e5e55d12" />
+**Screenshots**
+
+<img width="504" height="514" alt="Screenshot 2026-12-30 at 15 24 24" src="https://github.com/user-attachments/assets/de28356d-2bac-4acf-9a00-ddefcb5e12ec" />
+
+<img width="929" height="580" alt="Screenshot 2026-12-30 at 15 23 57" src="https://github.com/user-attachments/assets/fc738d58-820d-4b48-9e71-71bc25420d74" />
+
+
 
