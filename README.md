@@ -4,8 +4,6 @@ A proof-of-concept digital wallet that explores image-based authentication using
 
 The project brings together two engineering challenges: protecting image-based authentication material and building a wallet that can query balances, estimate transaction fees and submit native-asset or ERC-20 transactions.
 
-> **Project status:** Research / development prototype intended for isolated local testing. The repository contains both authentication and wallet implementations; the checked-in wallet does not yet enforce authentication-service approval before signing or submitting a transaction.
-
 ## Overview
 
 - **Image processing:** OpenCV-based randomized text watermarking of a supplied image.
