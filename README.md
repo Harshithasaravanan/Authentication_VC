@@ -305,8 +305,10 @@ The project demonstrates the image-sharing algorithm and separate authentication
 - Complete account allocation, transaction-receipt display and balance refresh; validate the error paths and external price-service failures.
 - Add project-level unit, API, integration and blockchain tests. The vendored Forge tests are not an application-specific evaluation suite.
 
-No production security guarantees, biometric accuracy figures, throughput benchmarks, or evaluated ML results are claimed by this repository snapshot.
-
 ---
 
 **H.A.D.** explores a combination of image processing, threshold cryptography and blockchain application development through a local-testnet wallet prototype.
+
+<img width="590" height="1278" alt="IMG_4865" src="https://github.com/user-attachments/assets/37a52a11-e80b-4354-bace-4f1ba488f8e9" />
+<img width="590" height="1278" alt="IMG_4866" src="https://github.com/user-attachments/assets/727c337e-40f1-4a76-b401-4037e5e55d12" />
+
